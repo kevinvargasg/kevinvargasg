@@ -48,7 +48,11 @@ A collection of 3D CAD models, mechanical assemblies, parametric designs, motion
       <sub>Certificate ID: C-PZ8T2EUDY4</sub><br><br>
       <img src="SOLIDWORKS%20DESIGN%20-%20PROFESSIONAL.png" width="250">
     </td>
-    <td></td>
+    <td align="center">
+      <strong>CSWP-DT</strong><br>
+      <sub>Certificate ID: C-AF8QDWMNGH</sub><br><br>
+      <img src="PROFESSIONAL%20-%20DRAWING%20TOOLS.png" width="250">
+    </td>
   </tr>
   <tr>
     <td align="center">
